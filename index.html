@@ -105,6 +105,8 @@
   .chars > div:nth-child(2){border-left:1.5px solid var(--g);border-right:1.5px solid var(--g);padding-left:96px;padding-right:40px}
   .chars > div:nth-child(3){padding-left:96px}
   .chars > div{min-width:0}
+  .chars.two{grid-template-columns:1fr 1fr}
+  .chars.two > div:nth-child(2){border-right:0}
   .chars b{display:block;font-size:20px;font-weight:700}
   .chars span{display:block;font-size:20px;line-height:1.25;margin-top:20px;max-width:330px;overflow-wrap:anywhere}
   .chars > div:nth-child(2) b{margin-top:-8px}
@@ -199,6 +201,58 @@
   .shake{animation:shk .35s}
   @keyframes shk{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
   @media (max-width:900px){.ase-card{padding:36px 22px;border-radius:22px}.ase-grid{grid-template-columns:1fr}}
+  .prod > p.prod-extra{font-size:17px;line-height:1.5;margin-top:18px;color:var(--ink2);max-width:1060px}
+  .txt-link{color:#00A832;text-decoration:underline;text-underline-offset:2px;font-weight:600}
+  .txt-link:hover{color:#007F26}
+  .fic-info{text-align:left;margin-top:8px}
+  .res-disc{font-size:12.5px;line-height:1.45;color:var(--ink)}
+  .sim-disc{background:#F1F9F3;border-radius:8px;padding:16px 22px;margin:34px 60px 0;font-size:15px;line-height:1.45;color:var(--ink)}
+  .fic-hist + .sim-disc{max-width:800px;margin:30px auto 0}
+  @media (max-width:1100px){.sim-disc{margin:30px 0 0}}
+  .md.md-big{max-width:1120px;width:100%;max-height:92vh;overflow:auto;padding:46px 56px 30px 80px;border-radius:14px}
+  .x-big{top:18px!important;right:22px!important;padding:6px}
+  .x-big svg{pointer-events:none;display:block}
+  .mi-side{position:absolute;left:14px;bottom:26px;display:flex;flex-direction:column;align-items:center;gap:26px}
+  .mi-side span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;color:#333}
+  .mi-afp{font-size:10.5px;font-weight:700}
+  .mi-vig{font-size:6.5px;letter-spacing:.3px;border-left:1px solid #333;padding-left:3px}
+  .mi-body{color:var(--ink2)}
+  .mi-h{font-size:27px;font-weight:500;line-height:1.3;text-align:center;color:var(--ink2);max-width:960px;margin:0 auto;padding:0 30px}
+  .mi-h sup,.mi-p sup,.mi-list sup{font-size:.55em}
+  .mi-body .mi-sub{font-size:21px;line-height:1.4;text-align:center;margin-top:22px;color:var(--ink2)}
+  .mi-body .mi-strong{font-size:24px;font-weight:700;line-height:1.35;text-align:center;margin-top:26px;color:var(--ink2)}
+  .mi-hr{border:0;border-top:3px solid #EAF7EC;margin:26px auto 30px;max-width:80%}
+  .mi-list{list-style:none;padding:0}
+  .mi-list li{position:relative;padding-left:22px;font-size:16px;line-height:1.55;margin-bottom:10px;color:var(--ink2)}
+  .mi-list li::before{content:"";position:absolute;left:4px;top:.62em;width:6px;height:6px;border-right:1.6px solid #5AC551;border-bottom:1.6px solid #5AC551;transform:rotate(-45deg)}
+  .mi-center{display:flex;justify-content:center}
+  .mi-center .mi-list{max-width:440px}
+  .mi-grid4{display:grid;grid-template-columns:repeat(4,1fr)}
+  .mi-grid4 > div{padding:0 22px}
+  .mi-grid4 > div + div{border-left:3px solid #7ED77A}
+  .mi-grid4 h4{font-size:17px;font-weight:700;color:var(--ink2);line-height:1.3}
+  .mi-body .mi-grid4 > div > p{color:var(--ink2);font-size:15.5px;line-height:1.45;margin:10px 0 16px}
+  .mi-grid4 .mi-list li{font-size:14.5px}
+  .mi-2col{display:grid;grid-template-columns:1fr 1fr;gap:50px;padding:0 40px}
+  .mi-2col h4{font-size:19px;font-weight:700;color:var(--ink2)}
+  .mi-body .mi-p{font-size:17px;line-height:1.5;margin-top:10px}
+  .mi-bar{display:flex;height:64px;margin-top:30px;max-width:330px;border-radius:2px;overflow:hidden}
+  .mi-bar span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:15px}
+  .mi-body .mi-cap{font-style:italic;font-size:15px;margin-top:26px;line-height:1.45}
+  .mi-vc{display:flex;align-items:center}
+  .mi-badge{display:block;width:max-content;margin:0 auto 16px;background:#FFF4D6;color:#8A6100;border:1px dashed #D9A72B;font-size:12px;font-weight:700;padding:5px 12px;border-radius:20px}
+  .mi-foot{margin-top:30px;text-align:center;font-style:italic;font-size:12px;line-height:1.35;color:#333}
+  .mi-body .mi-foot p.mi-clasif{font-style:normal;font-weight:600;font-size:12.5px;color:var(--ink2);margin-bottom:14px}
+  .mi-body .mi-foot p{margin:0 0 12px;font-size:12px;color:#333;line-height:1.4}
+  .mi-foot a{color:inherit}
+  @media (max-width:1000px){.md.md-big{padding:46px 22px 24px 50px}.mi-grid4{grid-template-columns:1fr 1fr;row-gap:28px}.mi-grid4 > div:nth-child(3){border-left:0}.mi-2col{grid-template-columns:1fr;padding:0}}
+  @media (max-width:640px){.mi-grid4{grid-template-columns:1fr}.mi-grid4 > div + div{border-left:0;border-top:3px solid #7ED77A;padding-top:20px}.mi-h{font-size:21px}.mi-strong{font-size:19px}.mi-sub{font-size:17px}}
+  /* Bloque del prospecto: "Ver documento" arriba, checkbox centrado debajo, luego el CTA */
+  .accept{flex-wrap:wrap;justify-content:center;text-align:center;row-gap:12px;column-gap:10px}
+  .accept .ver-doc{order:-1;flex-basis:100%;justify-content:center}
+  .verr{text-align:center}
+  .ver-doc{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#00A832;text-decoration:underline;text-underline-offset:2px}
+  .ver-doc:hover{color:#007F26}
   .mode-bar{display:flex;justify-content:flex-end;border-bottom:1px solid #D9D9D9;padding-bottom:16px;margin-bottom:14px}
   .mode-tabs{display:flex;background:#E9EBEA;border-radius:8px;padding:4px;gap:4px}
   .mode-tabs button{font-size:14px;font-weight:700;color:var(--ink);padding:8px 18px;border-radius:6px;border:2px solid transparent;transition:all .15s}
@@ -258,10 +312,36 @@
   .multi-h .chev{transition:transform .2s}
   .multi.open .chev{transform:rotate(180deg)}
   .multi-b{max-height:0;transition:max-height .3s ease;overflow:hidden}
-  .multi.open .multi-b{max-height:400px}
-  .multi-b > div{padding:4px 22px 22px 84px;font-size:14px;line-height:1.6;color:var(--ink2)}
-  .multi-b ul{margin:8px 0 14px 18px}
-  .multi-b .btn{font-size:13px;padding:10px 24px}
+  .multi.open .multi-b{max-height:2400px}
+  .multi-b{background:#fff}
+  .mix{padding:24px 14px 30px}
+  .mix-l{font-size:17px;font-weight:600;color:var(--ink)}
+  .mix .money{max-width:340px;height:46px;margin-top:12px;border-radius:8px}
+  .mix .money input{font-size:17px}
+  .mix-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  .mix-c{border:1.5px solid #E3E3E3;border-radius:14px;padding:20px 18px 16px;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s;background:#fff}
+  .mix-c.on{border-color:var(--g);box-shadow:0 4px 16px rgba(0,200,60,.10)}
+  .mix-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+  .mix-top h5{font-size:15.5px;font-weight:700;line-height:1.4;color:var(--ink)}
+  .mix-top input{width:22px;height:22px;accent-color:var(--g);flex:0 0 auto;cursor:pointer;margin-top:2px}
+  .mix-c > p{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:14px;flex:1;min-height:40px}
+  .mix-d{display:flex;align-items:center;gap:12px;margin-top:16px}
+  .mix-d b{font-size:14.5px;font-weight:700;color:var(--ink)}
+  .mix-d input[type=range]{flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:linear-gradient(to right,var(--g) var(--fill,0%),#E3E6EA var(--fill,0%));outline:0;cursor:pointer}
+  .mix-d input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#A8AEB5;border:0}
+  .mix-c.on .mix-d input[type=range]::-webkit-slider-thumb{background:var(--g)}
+  .mix-d input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#A8AEB5;border:0}
+  .mix-pct{display:flex;align-items:center;gap:6px}
+  .mix-pct input{width:46px;height:34px;border:1px solid #E3E3E3;border-radius:6px;text-align:right;padding:0 6px;font-size:14px;color:var(--ink);outline:0}
+  .mix-pct input:focus{border-color:var(--g)}
+  .mix-pct span{font-size:14px;font-weight:700}
+  .mix-amt{font-size:12px;color:var(--ink2);margin-top:6px;min-height:15px;text-align:right}
+  .mix-sim{font-size:11.5px;font-weight:700;color:#3FB33A;margin-top:12px;text-align:left;align-self:flex-start}
+  .mix-sim:hover{text-decoration:underline}
+  .mix-tot{text-align:center;font-size:16px;margin-top:26px;color:#D32F2F;font-weight:500}
+  .mix-tot.ok{color:#1E9E3A}
+  .mix .cta{max-width:390px;margin-top:10px}
+  @media (max-width:1000px){.mix-grid{grid-template-columns:1fr}}
 
   .soon{max-width:640px;margin:70px auto 0;text-align:center;background:#F6F6F6;border-radius:14px;padding:44px 30px}
   .soon b{font-size:22px}
@@ -369,21 +449,17 @@
       <span class="badge">Recomendado</span>
       <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00C83C" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
     </div>
-    <div class="multi-b"><div>
-      Combinar portafolios te permite equilibrar liquidez, horizonte y perfil de riesgo en una sola estrategia:
-      <ul>
-        <li><b>Liquidez:</b> parte de tu dinero disponible en portafolios a la vista.</li>
-        <li><b>Plazo fijo:</b> otra parte en C.A.T. con rentabilidad objetivo definida.</li>
-        <li><b>Largo plazo:</b> metas futuras con beneficios tributarios.</li>
-      </ul>
-      <button class="btn" data-modal="asesoria">Arma tu portafolio con un asesor</button>
-    </div></div>
+    <div class="multi-b" id="mix"></div>
   </div>
 
   <footer class="legal">
-    <p>Contenido informativo; no constituye recomendación profesional (Decreto 1239 de 2024 · CE 014 de 2025). La gráfica es ilustrativa y se basa en el desempeño del portafolio durante los últimos 365 días.<br>Las inversiones están sujetas a riesgo; la rentabilidad pasada no garantiza ni predice resultados futuros.</p>
-    <p><em>(2)</em>La rentabilidad objetivo es una rentabilidad estimada neta después de comisiones que se aspira alcanzar, basada en las características de los activos elegibles para realizar la inversión y las condiciones actuales de mercado. No obstante, Skandia no garantiza o promete rentabilidades futuras ni que esa rentabilidad objetivo se obtendrá.</p>
-    <p><em>(3)</em>Las rentabilidades históricas no son garantía de resultados futuros. Los portafolios pertenecientes al Fondo Voluntario de Pensión Skandia Multifund son administrados por Skandia AFP - ACCAI S.A. y difieren a los Fondos Obligatorios de Pensiones que prevé la Ley 100 de 1993.</p>
+    <p>Contenido informativo; no constituye recomendación profesional (Decreto 1239 de 2024 · CE 014 de 2025). La gráfica es ilustrativa y se basa en el desempeño del portafolio durante los últimos 365 días.</p>
+    <p>Las inversiones están sujetas a riesgo; la rentabilidad pasada no garantiza ni predice resultados futuros.</p>
+    <p><em>(1)</em> Beneficios tributarios: Los aportes al Fondo Voluntario de Pensión pueden acceder a beneficios tributarios y las operaciones realizadas con recursos del Fondo pueden estar exentas del GMF, de acuerdo con los artículos 126-1 y 879 del Estatuto Tributario y demás legislación vigente. La aplicación de estos beneficios está sujeta a los requisitos, límites y condiciones establecidos en la ley y a las condiciones particulares de cada cliente.</p>
+    <p><em>(2)</em> La rentabilidad objetivo es una rentabilidad estimada neta después de comisiones que se aspira alcanzar, basada en las características de los activos elegibles para realizar la inversión y las condiciones actuales de mercado. No obstante, Skandia no garantiza o promete rentabilidades futuras ni que esa rentabilidad objetivo se obtendrá.</p>
+    <p><em>(3)</em> Las rentabilidades históricas no son garantía de resultados futuros. Los portafolios pertenecientes al Fondo Voluntario de Pensión Skandia Multifund son administrados por Skandia AFP - ACCAI S.A. y difieren a los Fondos Obligatorios de Pensiones que prevé la Ley 100 de 1993.</p>
+    <p><em>(4)</em> Skandia INVEST-ED es un servicio que pertenece a la plataforma del Fondo Voluntario de Pensión Skandia Multifund.</p>
+    <p><em>(5)</em> Fondos de Inversión Colectiva administrados por Skandia Fiduciaria S.A.</p>
   </footer>
 </section>
 
@@ -397,17 +473,17 @@ const SMALL = '<small>*Rentabilidad histórica 365 días con corte a la fecha de
 
 const CARDS = [
   { id:'ritmo', title:'Mi dinero, a mi ritmo', img:'av1', ring:true,
-    items:['Rentabilidad objetivo en un plazo de 6 meses <b>(9%-10% EA)</b><sup>(2)</sup> y 12 meses <b>(10.5%-11.5% EA)</b><sup>(2)</sup>','Perfil conservador.','Sin monto mínimo.'],
-    info:{'Producto':'C.A.T. de Skandia Multifund','Rentabilidad objetivo':'6 meses: 9%-10% EA · 12 meses: 10.5%-11.5% EA','Perfil':'Conservador','Monto mínimo':'Sin monto mínimo'} },
+    items:['Rentabilidad Objetivo 6 meses <b>(9.5%-10.5% EA)</b><sup>(2)</sup> y 12 meses <b>(9.5%-10.5% EA)</b><sup>(2)</sup>.','Perfil de riesgo conservador','Portafolios cerrados a 6 meses y 12 meses'],
+    info:{'Producto':'C.A.T. de Skandia Multifund','Rentabilidad objetivo':'6 meses: 9.5%-10.5% EA · 12 meses: 9.5%-10.5% EA','Perfil':'Conservador','Plazos':'Portafolios cerrados a 6 y 12 meses'} },
   { id:'listo', title:'Mi dinero siempre listo', img:'av2',
-    items:['Rentabilidad: <b>6.34% EA</b>'+SMALL,'Perfil de riesgo conservador.','Sin monto mínimo.'],
-    info:{'Portafolios':'Vista, Liquidez Colombia, Skandia Pro y Liquidez USA','Rentabilidad':'6.34% EA (histórica 365 días)','Perfil':'Conservador','Monto mínimo':'Sin monto mínimo'} },
+    items:['Rentabilidad: <b>10.41% EA</b><sup>(3)</sup>.'+SMALL,'Perfil de riesgo conservador.','Sin monto mínimo.'],
+    info:{'Portafolios':'Vista, Liquidez Colombia, Skandia Pro y Liquidez USA','Rentabilidad':'10.41% EA (histórica 365 días)','Perfil':'Conservador','Monto mínimo':'Sin monto mínimo'} },
   { id:'futuro', title:'Mi dinero para el futuro', img:'av3',
-    items:['Rentabilidad : <b>X.XX% EA.</b>'+SMALL,'Perfil de riesgo conservador.','XXXXXXXXXXXXXXXXX'],
-    info:{'Portafolios':'Bonos Colombia Plus, Renta Fija Global, Acciones Global y Strategist Acciones Colombia','Rentabilidad':'X.XX% EA (histórica 365 días)','Perfil':'Conservador'} },
+    items:['Rentabilidad: <b>X.XX% EA.</b>'+SMALL,'Perfil de riesgo moderado y agresivo.','Sin monto mínimo.'],
+    info:{'Portafolios':'Bonos Colombia Plus, Renta Fija Global, Acciones Global y Strategist Acciones Colombia','Rentabilidad':'X.XX% EA (histórica 365 días)','Perfil':'Moderado y agresivo','Monto mínimo':'Sin monto mínimo'} },
   { id:'delega', title:'Delega y protege tu dinero', img:'av4',
-    items:['Rentabilidad : <b>6.56% EA.</b>'+SMALL,'Liquidez inmediata.','Sin monto mínimo.'],
-    info:{'Portafolios':'Mezcla cauta e Invested (INVEST-ED)','Rentabilidad':'6.56% EA (histórica 365 días)','Liquidez':'Inmediata','Monto mínimo':'Sin monto mínimo'} },
+    items:['Rentabilidad: <b>9.44% EA</b><sup>(3)</sup>.'+SMALL,'Perfil de riesgo conservador.','Sin monto mínimo.'],
+    info:{'Portafolios':'Mezcla cauta e Invested (INVEST-ED)','Rentabilidad':'9.44% EA (histórica 365 días)','Perfil':'Conservador','Monto mínimo':'Sin monto mínimo'} },
 ];
 
 const HIST_RATES = { 1:0.05, 2:0.15, 5:0.25 };   // regla del simulador histórico
@@ -415,40 +491,40 @@ const CAT_RATE = 0.10;                            // regla del simulador C.A.T.
 
 const PORTS = {
   vista:{ tab:'Vista', title:'Portafolio Especial Skandia Vista',
-    desc:'Tu dinero siempre disponible para cuando lo necesites, sin sacrificar su rentabilidad. Este portafolio está diseñado para personas prudentes que priorizan la tranquilidad sobre el riesgo.',
-    perfil:'Prudente', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija', horizonte:'Menos de 1 año', seed:11, url:'', rate:8.54, inicio:'2016-03', spread:1.5, hv:1.2 },
+    desc:'Tu dinero siempre disponible para cuando lo necesites, sin sacrificar su rentabilidad. Este portafolio está diseñado para personas prudentes que priorizan la tranquilidad sobre el riesgo. Es el portafolio más conservador de nuestra plataforma.',
+    perfil:'Conservador', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija de muy corto plazo.', horizonte:'Menos de 1 año', hlabel:'Horizonte sugerido', seed:11, url:'', rate:8.54, inicio:'2016-03', spread:1.5, hv:1.2 },
   liqcol:{ tab:'Liquidez Colombia', title:'Portafolio Skandia Strategist Liquidez Colombia',
-    desc:'Tu dinero disponible, cuando lo necesites mientras se invierte buscando crecimiento.',
-    perfil:'Prudente', activo:'Invierte principalmente en títulos de renta fija de menos de 2 años.', horizonte:'1 a 2 años', seed:23, url:'https://www.skandia.co/web/inversiones/portafolio-strategist-liquidez-colombia', rate:9.51, inicio:'2018-06', spread:2, hv:1.8 },
+    desc:'Tu dinero disponible cuando lo necesites, mientras se invierte buscando crecimiento.',
+    perfil:'Conservador', activo:'Invierte principalmente en títulos de renta fija de menos de 2 años.', horizonte:'1 a 2 años', hlabel:'Horizonte sugerido', seed:23, url:'https://www.skandia.co/web/inversiones/portafolio-strategist-liquidez-colombia', rate:9.51, inicio:'2018-06', spread:2, hv:1.8 },
   pro:{ tab:'Skandia Pro', title:'Portafolio Skandia Pro',
     desc:'Diversifica con deuda pública y privada para estabilizar tu inversión.',
-    perfil:'Prudente', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija', horizonte:'Menos de 1 año', seed:37, url:'https://www.skandia.co/web/inversiones/portafolio-especial-de-inversion-skandia-rentabilidad-objetivo-pro', rate:11.1, inicio:'2019-02', spread:2, hv:2 },
+    perfil:'Conservador', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija de mediano plazo', horizonte:'Entre 2 y 5 años', hlabel:'Horizonte sugerido', seed:37, url:'https://www.skandia.co/web/inversiones/portafolio-especial-de-inversion-skandia-rentabilidad-objetivo-pro', rate:11.1, inicio:'2019-02', spread:2, hv:2 },
   liqusa:{ tab:'Liquidez USA', title:'Portafolio Skandia Strategist Liquidez USA',
-    desc:'Tu dinero siempre disponible para cuando lo necesites, sin sacrificar su rentabilidad. Este portafolio está diseñado para personas prudentes que priorizan la tranquilidad sobre el riesgo.',
-    perfil:'Prudente', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija', horizonte:'Menos de 1 año', seed:53, url:'https://www.skandia.co/web/inversiones/portafolio-strategist-liquidez-usa', rate:7.85, inicio:'2020-08', spread:2.5, hv:4 },
+    desc:'Inviertes y retiras en pesos, sin necesidad de una cuenta en dólares. El portafolio sigue el comportamiento del dólar a través de instrumentos líquidos, así que tu resultado depende sobre todo de la tasa de cambio: sube cuando el dólar se fortalece frente al peso y baja cuando se debilita.',
+    perfil:'Agresivo', activo:'Invierte principalmente en cuentas de ahorro y títulos de renta fija en dólares.', horizonte:'Menos de un año si tu intención es exponerte al comportamiento del dólar.', hlabel:'Horizonte sugerido', seed:53, url:'https://www.skandia.co/web/inversiones/portafolio-strategist-liquidez-usa', rate:7.85, inicio:'2020-08', spread:2.5, hv:4 },
 };
 
 const PORTS_FUT = {
-  bonoscol:{ tab:'Bonos Colombia Plus', title:'Portafolio Skandia Bonos Colombia Plus',
+  bonoscol:{ tab:'Bonos Colombia Plus', hlabel:'Horizonte sugerido', title:'Portafolio Skandia Bonos Colombia Plus',
     desc:'Una alternativa para los que prefieren alternativas de inversión a nivel local.',
-    perfil:'Observador', activo:'invierte en activos de renta fija de deuda pública y corporativa local', horizonte:'1 año', seed:61, url:'https://www.skandia.co/web/inversiones/portafolio-skandia-bonos-plus', rate:10.42, inicio:'2014-05', spread:3, hv:4 },
-  rfglobal:{ tab:'Renta Fija Global', title:'Portafolio especial renta fija global',
-    desc:'Diseñada para quien busca invertir en instrumentos diversificados a escala global',
-    perfil:'Arriesgado', activo:'invierte en países más desarrollados, y aumenta tu exposición a monedas fuertes como el dólar.', horizonte:'XXXXX', seed:71, url:'https://www.skandia.co/web/inversiones/portafolio-renta-fija-global', rate:6.95, inicio:'2017-09', spread:3.5, hv:6 },
-  accglobal:{ tab:'Acciones Global', title:'Portafolio Skandia Acciones global',
-    desc:'Diseñada para quién busca oportunidades de inversión a nivel internacional.',
-    perfil:'Arriesgado', activo:'invierte en títulos de renta fija, renta variable, inversiones alternativas y todos los subyacentes del portafolio denominado en dólares.', horizonte:'XXXXX', seed:83, url:'https://www.skandia.co/web/inversiones/portafolio-skandia-acciones-global', rate:14.2, inicio:'2011-09', spread:7, hv:14 },
-  stratcol:{ tab:'Strategist Acciones Colombia', title:'Strategist Acciones Colombia',
-    desc:'Xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
-    perfil:'Arriesgado', activo:'invierte en títulos de renta fija, renta variable, inversiones alternativas y todos los subyacentes del portafolio denominado en dólares.', horizonte:'XXXXX', seed:97, url:'', rate:12.35, inicio:'2013-01', spread:8, hv:16 },
+    perfil:'Conservador', activo:'Invierte en activos de renta fija de deuda pública y corporativa local de mediano a largo plazo.', horizonte:'De 5 años en adelante.', seed:61, url:'https://www.skandia.co/web/inversiones/portafolio-skandia-bonos-plus', rate:10.42, inicio:'2014-05', spread:3, hv:4 },
+  rfglobal:{ tab:'Renta Fija Global', hlabel:'Horizonte sugerido', title:'Portafolio especial renta fija global',
+    desc:'Diseñado para quien busca invertir en instrumentos de renta fija a escala global.',
+    perfil:'Arriesgado', activo:'Invierte en instrumentos de renta fija en deuda pública y deuda privada a nivel global, combinando los rendimientos de este tipo de activos con la exposición a diferentes monedas.', horizonte:'De 3 años en adelante.', seed:71, url:'https://www.skandia.co/web/inversiones/portafolio-renta-fija-global', rate:6.95, inicio:'2017-09', spread:3.5, hv:6 },
+  accglobal:{ tab:'Acciones Global', hlabel:'Horizonte Sugerido', title:'Portafolio Skandia Acciones global',
+    desc:'Diseñado para quien busca oportunidades de inversión exponiéndose al crecimiento de acciones de empresas a nivel global.',
+    perfil:'Arriesgado', activo:'Invierte en instrumentos expuestos al comportamiento de acciones de empresas listadas en bolsa a nivel global.', horizonte:'De 5 años en adelante.', seed:83, url:'https://www.skandia.co/web/inversiones/portafolio-skandia-acciones-global', rate:14.2, inicio:'2011-09', spread:7, hv:14 },
+  stratcol:{ tab:'Strategist Acciones Colombia', hlabel:'Horizonte sugerido', title:'Strategist Acciones Colombia',
+    desc:'Diseñado para quien busca oportunidades de inversión exponiéndose al crecimiento de acciones de empresas colombianas listadas en la bolsa de valores de colombia.',
+    perfil:'Arriesgado', activo:'Invierte en instrumentos expuestos al comportamiento de acciones de empresas listadas en la Bolsa de Valores de Colombia.', horizonte:'De 5 años en adelante', seed:97, url:'', rate:12.35, inicio:'2013-01', spread:8, hv:16 },
 };
 const PORTS_DEL = {
-  mezcla:{ tab:'Mezcla cauta', title:'Portafolio Mezcla Cauta',
+  mezcla:{ tab:'Mezcla cauta', projNote:'La línea central es el escenario esperado según la rentabilidad histórica del portafolio. Tu inversión puede ubicarse dentro del rango estimado.', hlabel:'Horizonte sugerido', title:'Portafolio Mezcla Cauta',
     desc:'Tú defines cómo quieres invertir. Nosotros gestionamos el portafolio.',
-    perfil:'Prudente', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija', horizonte:'1 a 2 años', seed:109, rate:9.2, inicio:'2019-10', spread:3, hv:4 },
-  invested:{ tab:'Invested', title:'INVEST-ED', informativo:true,
-    desc:'No necesitas ser un experto en inversiones, para eso estamos nosotros, invierte sin complicaciones y alcanza tus objetivos',
-    perfil:'Prudente.', activo:'Invierte principalmente en cuentas de ahorro, y títulos de renta fija.', horizonte:'1 a 2 años.',
+    perfil:'Prudente', activo:'Es una mezcla de portafolios de bajo riesgo que invierten principalmente en renta fija.', horizonte:'1 a 2 años', seed:109, rate:9.2, inicio:'2019-10', spread:3, hv:4 },
+  invested:{ tab:'Invested', hlabel:'Horizonte sugerido', title:'INVEST-ED', informativo:true,
+    desc:'No necesitas ser un experto en inversiones, con Invest-ED responde unas preguntas y te recomendamos una mezcla adecuada para tu perfil de riesgo, plazo de inversión y tus objetivos.',
+    perfil:'El perfil de riesgo depende de la mezcla que se te asigne luego de responder la encuesta.', horizonte:'1 a 2 años.',
     url:'https://www.skandia.co/web/inversiones/portafolio-skandia-invested' },
 };
 const MEZCLAS = [['CAUTA',9.2],['DISCRETA',8.0],['PACIENTE',8.0],['DINÁMICA',7.7],['DECIDIDA',8.1],['AUDAZ',9.7]];
@@ -474,30 +550,45 @@ const CARDS_FIC = [
   { id:'catfidu', title:'Mi dinero a plazo fijo', img:'av1', cta:'SIMULAR AHORA',
     items:['<b>C.A.T. de Skandia Fiduciaria</b>.','Rentabilidad objetivo definida desde el inicio.','Plazos de 6 y 12 meses.'],
     info:{'Producto':'C.A.T. de Skandia Fiduciaria','Perfil':'Prudente','Plazos':'6 y 12 meses'} },
-  { id:'asesor', title:'Quiero que me asesoren', img:'av4', cta:'QUIERO ASESORÍA',
+  { id:'asesor', title:'Quiero que me asesoren', img:'av4', cta:'QUIERO ASESORÍA', noMore:true,
     items:['Habla con un asesor experto de Skandia.','Te ayudamos a elegir el fondo para tu objetivo.','Sin costo ni compromiso.'],
-    info:{'Servicio':'Asesoría personalizada','Costo':'Sin costo','Canal':'Te contactamos por teléfono o correo'} },
+  },
 ];
 const PORTS_FIC = {
-  efectivo:{ tab:'FIC Efectivo', title:'Fondo de Inversión Colectiva Skandia Efectivo', soloHist:true, url:'',
+  efectivo:{ tab:'FIC Efectivo', hlabel:'Horizonte sugerido', title:'Fondo de Inversión Colectiva Skandia Efectivo', soloHist:true, url:'',
     desc:'Maneja eficientemente tu liquidez, con una estrategia conservadora en efectivo y renta fija de corto plazo.',
-    perfil:'Prudente', activo:'Invierte principalmente en títulos de renta fija de menos de 2 años.', horizonte:'1 a 2 años',
+    perfil:'Conservador', activo:'Invierte principalmente en títulos de renta fija de menos de 2 años.', horizonte:'1 a 2 años',
     seed:211, rate:9.1, inicio:'2012-04', hv:1 },
-  monetario:{ tab:'FIC Monetario', title:'Fondo de Inversión Colectiva Skandia Monetario', soloHist:true, url:'',
+  monetario:{ tab:'FIC Monetario', hlabel:'Horizonte sugerido', title:'Fondo de Inversión Colectiva Skandia Monetario', soloHist:true, url:'',
     desc:'Una alternativa para recursos líquidos, con inversiones de muy corto plazo y menor exposición a fluctuaciones de mercado.',
-    perfil:'Prudente', activo:'Invierte en cuentas de ahorro y títulos de renta fija a corto plazo (duración ≤120 días)', horizonte:'1 año',
+    perfil:'Conservador', activo:'Invierte en cuentas de ahorro y títulos de renta fija a corto plazo (duración ≤120 días)', horizonte:'1 año',
     seed:223, rate:8.7, inicio:'2019-06', hv:0.8 },
-  multiplazo:{ tab:'FIC Multiplazo', title:'Fondo de Inversión Colectiva Skandia Multiplazo', soloHist:true, url:'',
-    desc:'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX',
-    perfil:'Prudente', activo:'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXX', horizonte:'1 a 2 años',
+  multiplazo:{ tab:'FIC Multiplazo', hlabel:'Horizonte sugerido', title:'Fondo de Inversión Colectiva Skandia Multiplazo', soloHist:true, url:'',
+    desc:'Se maneja en los siguientes plazos: 30, 60, 90, 180 o 360 días.',
+    perfil:'Conservador', activo:'Invierte en instrumentos de renta fija local y global, con una estrategia diversificada y plazos de permanencia definidos.', horizonte:'1 a 2 años',
     seed:227, rate:10.2, inicio:'2015-09', hv:2.5 },
 };
+// Texto legal común de los FIC de Skandia Fiduciaria (va dentro del bloque del simulador)
+const FIC_LEGAL = 'Fondo administrado por Skandia Fiduciaria S.A.<br><br>Las obligaciones de la sociedad administradora del fondo de inversión colectiva relacionadas con la gestión del portafolio son de medio y no de resultado. Los dineros entregados por los inversionistas al fondo de inversión colectiva no son depósitos, ni generan para la sociedad administradora las obligaciones propias de una institución de depósito.';
+// Textos propios de Fiduciaria (disclaimer del simulador e información ampliada)
+const LINK = (url, txt='aquí') => `<a class="txt-link" href="${url}" target="_blank" rel="noopener noreferrer">${txt}</a>`;
+Object.assign(PORTS_FIC.efectivo, {
+  disc: 'Rentabilidad histórica 365 días participación tipo D FIC Skandia Efectivo, con corte a la fecha de visualización.',
+  url: 'https://www.skandia.co/fondo-colectivo-efectivo',
+  simInfo: FIC_LEGAL
+});
+Object.assign(PORTS_FIC.monetario, {
+  disc: 'Rentabilidad histórica 365 días participación tipo C FIC Skandia Monetario, con corte a la fecha de visualización.',
+  url: 'https://www.skandia.co/fiduciaria/fic-skandia-monetario',
+  simInfo: FIC_LEGAL
+});
+PORTS_FIC.multiplazo.simInfo = FIC_LEGAL;
 GROUPS.ficliq = PORTS_FIC;
 // Configuración de cada C.A.T. (mismo simulador de dos momentos)
 const CAT_CFG = {
   ritmo:{ title:'C.A.T. de Skandia Multifund', url:URL_CAT,
     desc:'Una alternativa de inversión a plazo fijo con una rentabilidad objetivo definida desde el inicio.',
-    chars:{perfil:'Prudente', activo:'Invierte en títulos de renta fija, de deuda pública y deuda privada, locales e internacionales.', horizonte:'cerrados a 6 meses y 12 meses'} },
+    chars:{perfil:'Conservador', activo:'Invierte en títulos de renta fija, deuda pública y deuda privada.', horizonte:'Portafolios con plazo definido a 6 y 12 meses.', hlabel:'Horizonte de inversión'} },
   catfidu:{ title:'C.A.T. de Skandia Fiduciaria', url:'',
     desc:'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXX',
     chars:{perfil:'Prudente', activo:'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX XXXXXXXXXXXXXXXXXXXX', horizonte:'XXXXXXXXXXXXXXXXXXXX'} },
@@ -546,7 +637,7 @@ function renderCards(){
       <h4>${c.title}</h4>
       <ul>${c.items.map(i=>`<li>${CHEV}<div>${i}</div></li>`).join('')}</ul>
       <button class="btn btn-sim ${sel?'is-sel':''}">${sel?'SELECCIONADO':(c.cta||'SIMULAR AHORA')}</button>
-      <button class="more" data-more="${c.id}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#00C83C" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.5"/></svg>Conoce más información</button>
+      ${c.noMore?'':`<button class="more" data-more="${c.id}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#00C83C" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.5"/></svg>Conoce más información</button>`}
     </article>`;
   }).join('');
 }
@@ -556,7 +647,7 @@ function switchTab(tab, silent){
   if(S.tab===tab && silent) return;
   S.tab=tab; S.card=null; S.port=null;
   renderCards();
-  $('#steps').classList.remove('hidden'); $('#multi').classList.add('hidden');
+  $('#steps').classList.remove('hidden'); $('#multi').classList.add('hidden'); $('#multi').classList.remove('open');
   renderDetail();
 }
 
@@ -564,7 +655,9 @@ function selectCard(id){
   if(S.card!==id){ S.card=id; S.port=null; }
   renderCards();
   $('#steps').classList.toggle('hidden', !!S.card);
-  $('#multi').classList.toggle('hidden', !S.card);
+  // Mezcla de portafolios: solo Fondo Voluntario de Pensión (los FIC no se pueden mezclar entre sí)
+  $('#multi').classList.toggle('hidden', !S.card || S.tab!=='fvp');
+  if(S.tab!=='fvp') $('#multi').classList.remove('open');
   renderDetail();
   setTimeout(()=>$('#detail').scrollIntoView({behavior:'smooth',block:'start'}), 60);
 }
@@ -572,13 +665,16 @@ function selectCard(id){
 /* =================== DETAIL =================== */
 function charsHTML(p){
   return `<h5>Características</h5>
-  <div class="chars">
+  <div class="chars ${p.activo?'':'two'}">
     <div><b>Perfil de riesgo</b><span>${p.perfil}</span></div>
-    <div><b>Tipo de activo</b><span>${p.activo}</span></div>
-    <div><b>Plazo sugerido</b><span>${p.horizonte}</span></div>
+    ${p.activo?`<div><b>Tipo de activo</b><span>${p.activo}</span></div>`:''}
+    <div><b>${p.hlabel||'Horizonte sugerido'}</b><span>${p.horizonte}</span></div>
   </div>`;
 }
-const INFO_TIP = '<span class="info" tabindex="0">i<span class="tip">El prospecto contiene las reglas, riesgos, comisiones y políticas de inversión del portafolio. Léelo antes de invertir.</span></span>';
+const SIM_DISC = '<div class="sim-disc">Rentabilidad histórica 365 días con corte a la fecha de visualización.<br>Las inversiones están sujetas a riesgo; la rentabilidad pasada no garantiza ni predice resultados futuros.</div>';
+// Validación del prospecto: el aviso solo aparece al intentar continuar sin aceptar
+function prospectoOk(ok, errSel){ const el=$(errSel); if(el) el.classList.toggle('hidden', ok); return ok; }
+const INFO_TIP = '<a href="#" class="ver-doc" data-doc>Ver documento <svg width="15" height="15" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#00C83C"/><path d="M8 12h8M13 8.5l3.5 3.5-3.5 3.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>';
 
 function renderDetail(){
   const d = $('#detail');
@@ -599,15 +695,15 @@ function renderDetail(){
       ${charsHTML(cfg.chars)}
       <div class="sim">
         <div>
-          <p class="field-l">¿Con cuánto dinero quieres empezar a invertir tu ahorro?</p>
-          <div class="money"><i>$</i><input id="cat-monto" inputmode="numeric" placeholder="Ingresa un valor" value="${S.cat.monto?S.cat.monto.toLocaleString('es-CO'):''}"></div>
-          <p class="field-l" style="margin-top:22px;font-size:17px;color:var(--ink)">Plazo de inversion</p>
+          <p class="field-l" style="font-size:17px;color:var(--ink)">Plazo de inversión</p>
           <div class="seg" id="cat-plazo">
             <button data-plazo="6" class="${S.cat.plazo===6?'on':''}">6 Meses</button>
             <button data-plazo="12" class="${S.cat.plazo===12?'on':''}">12 Meses</button>
           </div>
-          <p class="cat-rent">Rentabilidad objetivo promedio: 10.00% E.A<sup>(2)</sup></p>
+          <p class="cat-rent" id="cat-rango">${catRangoTxt(S.cat.plazo)}</p>
           <p class="cat-note">El cálculo se realiza con el punto medio del rango objetivo del portafolio.</p>
+          <p class="field-l" style="margin-top:30px;font-size:17px;color:var(--ink)">¿Con cuánto dinero quieres empezar a invertir tu ahorro?</p>
+          <div class="money"><i>$</i><input id="cat-monto" inputmode="numeric" placeholder="Ingresa un valor" value="${S.cat.monto?S.cat.monto.toLocaleString('es-CO'):''}"></div>
           <p class="cat-get">Podrías obtener hasta:</p>
           <div class="cat-box" id="cat-proj"></div>
           <p class="res-range" id="cat-range" style="margin-top:10px"></p>
@@ -620,10 +716,11 @@ function renderDetail(){
           <div id="cat-right" class="hidden">
           <div id="cat-chart"></div>
           <div class="legend vleg">
-            <span>${LEG_LINE}Escenario ideal / esperado</span><span>${LEG_AREA}Rango estimado</span><span>${LEG_DASH}Sin invertir</span>
+            <span>${LEG_LINE}Escenario simulado</span><span>${LEG_AREA}Rango estimado</span><span>${LEG_DASH}Sin invertir</span>
           </div>
-          <p class="ch-note">La línea central es el escenario esperado con la rentabilidad objetivo promedio (10% E.A). Tu inversión puede ubicarse por encima o por debajo de esa línea dentro del rango estimado. La rentabilidad objetivo no está garantizada.</p>
-          <div class="accept"><input type="checkbox" id="cat-ok" ${S.cat.ok?'checked':''}><label for="cat-ok">Acepto el prospecto del portafolio.</label>${INFO_TIP}</div>
+          <p class="ch-note">La línea central es el escenario simulado con la rentabilidad objetivo. Tu inversión puede ubicarse por encima o por debajo de esa línea dentro del rango estimado. La rentabilidad objetivo no está garantizada. El retiro anticipado puede estar sujeto a condiciones, plazos mínimos de permanencia, comisiones o ajustes en el rendimiento según el reglamento o prospecto vigente.</p>
+          <div class="accept"><input type="checkbox" id="cat-ok" ${S.cat.ok?'checked':''}><label for="cat-ok">Recibí y conozco el prospecto del portafolio.</label>${INFO_TIP}</div>
+          <p class="verr hidden" id="cat-err">Debes aceptar el prospecto del portafolio para continuar.</p>
           <button class="cta ${S.cat.ok?'ok':''}" id="cat-cta">¡Quiero invertir!</button>
           </div>
         </div>
@@ -634,10 +731,11 @@ function renderDetail(){
       const b=e.target.closest('[data-plazo]'); if(!b) return;
       S.cat.plazo=+b.dataset.plazo;
       $('#cat-plazo').querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b));
+      $('#cat-rango').innerHTML = catRangoTxt(S.cat.plazo);
       updateCat();
     });
-    $('#cat-ok').addEventListener('change', e=>{ S.cat.ok=e.target.checked; $('#cat-cta').classList.toggle('ok', S.cat.ok); });
-    $('#cat-cta').addEventListener('click', ()=>invest(cfg.title, S.cat.ok, S.cat.monto, S.cat.plazo? S.cat.plazo+' meses':null));
+    $('#cat-ok').addEventListener('change', e=>{ S.cat.ok=e.target.checked; $('#cat-cta').classList.toggle('ok', S.cat.ok); if(S.cat.ok) prospectoOk(true,'#cat-err'); });
+    $('#cat-cta').addEventListener('click', ()=>prospectoOk(S.cat.ok,'#cat-err') && invest(cfg.title, S.cat.ok, S.cat.monto, S.cat.plazo? S.cat.plazo+' meses':null));
     updateCat();
     return;
   }
@@ -665,6 +763,11 @@ function renderDetail(){
 }
 
 /* ---------- Simulador C.A.T. ---------- */
+// Rango objetivo mostrado según el plazo (textos; el cálculo sigue la regla del 10%)
+const CAT_RANGOS = { 6:'9,00% a 10,00%', 12:'9,50% a 10,50%' };
+const catRangoTxt = plazo => plazo
+  ? `Rango objetivo: ${CAT_RANGOS[plazo]} E.A.<sup>(2)</sup>`
+  : `Rango objetivo: 6 meses ${CAT_RANGOS[6]} E.A. · 12 meses ${CAT_RANGOS[12]} E.A.<sup>(2)</sup>`;
 // Banda de escenarios del C.A.T.: centro 10% (regla del simulador), rango 9% – 11% sobre el monto al final del plazo
 const CAT_BAND = { rate: CAT_RATE*100, spread: 1 };
 function catSeries(monto, plazo){
@@ -680,7 +783,7 @@ function updateCat(){
   $('#cat-right').classList.toggle('hidden', !plazo);
   $('#cat-proj').innerHTML = plazo ? `<strong>${fmt(monto?fin:0)}</strong><span>en ${plazo} meses</span>` : '';
   if(plazo) $('#cat-chart').innerHTML = projChart(CAT_BAND, catSeries(monto, plazo), monto>0);
-  $('#cat-range').innerHTML = plazo && monto ? `Rango estimado: <b>${fmt(monto*(1+(CAT_BAND.rate-CAT_BAND.spread)/100))}</b> – <b>${fmt(monto*(1+(CAT_BAND.rate+CAT_BAND.spread)/100))}</b>` : '';
+  $('#cat-range').innerHTML = plazo && monto ? `Rango estimado: <b>${fmt(monto*(1+(CAT_BAND.rate-CAT_BAND.spread)/100))}</b> – <b>${fmt(monto*(1+(CAT_BAND.rate+CAT_BAND.spread)/100))}</b> en ${plazo} meses` : '';
 }
 
 function catChart(monto, plazo){
@@ -756,7 +859,7 @@ function renderPort(){
           <div class="ch-head"><div><b>Comportamiento histórico</b><span id="h-sub">Datos pasados · últimos 5 años</span></div><span class="ch-pill" id="h-pill">+25% en 5 años</span></div>
           <div id="h-chart"></div>
           <p class="ch-foot">Rendimiento pasado. No garantiza resultados futuros.</p>
-          <div class="accept"><input type="checkbox" id="h-ok" ${h.ok?'checked':''}><label for="h-ok">Acepto el prospecto del portafolio.</label>${INFO_TIP}</div>
+          <div class="accept"><input type="checkbox" id="h-ok" ${h.ok?'checked':''}><label for="h-ok">Recibí y conozco el prospecto del portafolio.</label>${INFO_TIP}</div>
           <button class="cta ${h.ok?'ok':''}" id="h-cta">¡Quiero invertir!</button>
         </div>
       </div>
@@ -822,7 +925,7 @@ function renderVol(){
       <div class="res">
         <p class="res-l">Rentabilidad E.A. histórica</p>
         <p class="res-r">${p.rate.toFixed(2).replace('.',',')}%</p>
-        <p class="res-n">Rentabilidad histórica 365 días con corte a la fecha de visualización</p>
+        <p class="res-n res-disc">Rentabilidad histórica 365 días con corte a la fecha de visualización.<br>Las inversiones están sujetas a riesgo; la rentabilidad pasada no garantiza ni predice resultados futuros.</p>
         <hr>
         <p class="res-l" id="v-acc-l">Habrías acumulado</p>
         <p class="res-acc empty" id="v-total">Rendimiento histórico</p>
@@ -840,8 +943,8 @@ function renderVol(){
       <div id="v-chart"></div>
       <div class="legend vleg" id="v-leg"></div>
       <p class="ch-note" id="v-note"></p>
-      <div class="accept"><input type="checkbox" id="v-ok" ${v.ok?'checked':''}><label for="v-ok">Acepto el prospecto del portafolio.</label>${INFO_TIP}</div>
-      <p class="verr ${v.ok?'hidden':''}" id="v-err">Debes aceptar el prospecto del portafolio para continuar.</p>
+      <div class="accept"><input type="checkbox" id="v-ok" ${v.ok?'checked':''}><label for="v-ok">Recibí y conozco el prospecto del portafolio.</label>${INFO_TIP}</div>
+      <p class="verr hidden" id="v-err">Debes aceptar el prospecto del portafolio para continuar.</p>
       <button class="cta ${v.ok?'ok':''}" id="v-cta">¡Quiero invertir!</button>
     </div>
   </div>`;
@@ -867,8 +970,8 @@ function renderVol(){
     const b=e.target.closest('[data-mode]'); if(!b) return;
     v.mode=b.dataset.mode; $('#v-mode').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); drawVolChart();
   });
-  $('#v-ok').addEventListener('change', e=>{ v.ok=e.target.checked; $('#v-cta').classList.toggle('ok',v.ok); $('#v-err').classList.toggle('hidden',v.ok); });
-  $('#v-cta').addEventListener('click', ()=>invest(p.title, v.ok, v.monto, v.plazo ? plazoTxt() : null));
+  $('#v-ok').addEventListener('change', e=>{ v.ok=e.target.checked; $('#v-cta').classList.toggle('ok',v.ok); if(v.ok) prospectoOk(true,'#v-err'); });
+  $('#v-cta').addEventListener('click', ()=>prospectoOk(v.ok,'#v-err') && invest(p.title, v.ok, v.monto, v.plazo ? plazoTxt() : null));
   updateVol();
 }
 
@@ -917,8 +1020,8 @@ function drawVolChart(){
   } else {
     const s = volSeries(p.rate), has = s.months>0 && (v.monto>0 || (v.rec && v.aporte>0));
     $('#v-chart').innerHTML = projChart(p, s, has);
-    $('#v-leg').innerHTML = `<span>${LEG_LINE}Escenario ideal / esperado</span><span>${LEG_AREA}Rango estimado</span><span>${LEG_DASH}Sin invertir</span>`;
-    $('#v-note').textContent = 'La línea central es el escenario esperado según la rentabilidad histórica del portafolio. Tu inversión puede ubicarse por encima o por debajo de esa línea dentro del rango estimado. Los resultados proyectados no están garantizados.';
+    $('#v-leg').innerHTML = `<span>${LEG_LINE}Escenario simulado</span><span>${LEG_AREA}Rango estimado</span><span>${LEG_DASH}Sin invertir</span>`;
+    $('#v-note').textContent = p.projNote || 'La línea central es el escenario esperado según la rentabilidad histórica del portafolio. Tu inversión puede ubicarse por encima o por debajo de esa línea dentro del rango estimado. Los resultados proyectados no están garantizados.';
   }
 }
 
@@ -1016,13 +1119,15 @@ function renderFicHist(p){
     <div class="mode-bar"><span class="fic-tag">Histórica</span></div>
     <div id="f-chart">${histStaticChart(p)}</div>
     <div class="legend vleg"><span>${LEG_LINE}Valor histórico del portafolio</span></div>
-    <p class="ch-note">Gráfica de consulta: muestra cómo ha crecido $ 1.000.000 invertido desde el inicio del fondo. Rentabilidades pasadas no garantizan resultados futuros.</p>
-    <div class="accept"><input type="checkbox" id="f-ok" ${S.ficOk?'checked':''}><label for="f-ok">Acepto el prospecto del portafolio.</label>${INFO_TIP}</div>
-    <p class="verr ${S.ficOk?'hidden':''}" id="f-err">Debes aceptar el prospecto del portafolio para continuar.</p>
+    <p class="ch-note">Gráfica de consulta: muestra cómo ha crecido $ 1.000.000 invertido desde el inicio del fondo.</p>
+    <p class="res-n res-disc" style="text-align:left;margin-top:14px">${p.disc || 'Rentabilidad histórica 365 días con corte a la fecha de visualización.<br>Las inversiones están sujetas a riesgo; la rentabilidad pasada no garantiza ni predice resultados futuros.'}</p>
+    ${p.simInfo?`<p class="res-n res-disc fic-info">${p.simInfo}</p>`:''}
+    <div class="accept"><input type="checkbox" id="f-ok" ${S.ficOk?'checked':''}><label for="f-ok">Recibí y conozco el prospecto del portafolio.</label>${INFO_TIP}</div>
+    <p class="verr hidden" id="f-err">Debes aceptar el prospecto del portafolio para continuar.</p>
     <button class="cta ${S.ficOk?'ok':''}" id="f-cta" style="max-width:520px">¡Quiero invertir!</button>
   </div>`;
-  $('#f-ok').addEventListener('change', e=>{ S.ficOk=e.target.checked; $('#f-cta').classList.toggle('ok',S.ficOk); $('#f-err').classList.toggle('hidden',S.ficOk); });
-  $('#f-cta').addEventListener('click', ()=>invest(p.title, S.ficOk, 0, null));
+  $('#f-ok').addEventListener('change', e=>{ S.ficOk=e.target.checked; $('#f-cta').classList.toggle('ok',S.ficOk); if(S.ficOk) prospectoOk(true,'#f-err'); });
+  $('#f-cta').addEventListener('click', ()=>prospectoOk(S.ficOk,'#f-err') && invest(p.title, S.ficOk, 0, null));
 }
 
 /* ---------- FIC (Tarjeta 3): formulario de asesoría ---------- */
@@ -1082,12 +1187,13 @@ function renderInvested(p){
           ${investedChart()}
         </div>
         <p class="inv-note">Las rentabilidades de las mezclas son tomadas desde el 1 de enero a 31 de diciembre de 2024.</p>
-        <div class="accept"><input type="checkbox" id="inv-ok" ${S.invOk?'checked':''}><label for="inv-ok">Acepto el prospecto del portafolio.</label>${INFO_TIP}</div>
+        <div class="accept"><input type="checkbox" id="inv-ok" ${S.invOk?'checked':''}><label for="inv-ok">Recibí y conozco el prospecto del portafolio.</label>${INFO_TIP}</div>
+        <p class="verr hidden" id="inv-err">Debes aceptar el prospecto del portafolio para continuar.</p>
         <button class="cta ${S.invOk?'ok':''}" id="inv-cta">¡Quiero invertir!</button>
       </div>
     </div></div>`;
-  $('#inv-ok').addEventListener('change', e=>{ S.invOk=e.target.checked; $('#inv-cta').classList.toggle('ok', S.invOk); });
-  $('#inv-cta').addEventListener('click', ()=>invest('INVEST-ED', S.invOk, 0, null));
+  $('#inv-ok').addEventListener('change', e=>{ S.invOk=e.target.checked; $('#inv-cta').classList.toggle('ok', S.invOk); if(S.invOk) prospectoOk(true,'#inv-err'); });
+  $('#inv-cta').addEventListener('click', ()=>prospectoOk(S.invOk,'#inv-err') && invest('INVEST-ED', S.invOk, 0, null));
 }
 function investedChart(){
   const W=470,H=210,L=44,R=56,T=14,B=30, max=12;
@@ -1180,7 +1286,153 @@ function invest(prod, ok, monto, plazo){
     <p style="font-size:12px;margin-top:16px">Prototipo: aquí continuaría el flujo de perfilamiento, verificación de identidad y primer aporte.</p>
     <button class="btn" style="width:100%;padding:14px 0;margin-top:14px" data-close>Continuar</button>`);
 }
+/* ---------- Mezcla de portafolios (solo Fondo Voluntario de Pensión) ---------- */
+const MIX = [
+  { id:'cat12', title:'Portafolio Especial C.A.T. 12 meses', desc:'Para tu meta con fecha: llegas en 12 meses.', rate:'10.00', go:{card:'ritmo', plazo:12} },
+  { id:'cat6',  title:'Portafolio Especial C.A.T. 6 meses', desc:'Para metas más cercanas: 6 meses.', rate:'10.00', go:{card:'ritmo', plazo:6} },
+  { id:'liqcol',title:'Portafolio Skandia Strategist Liquidez Colombia', desc:'Tu dinero a la mano, creciendo mientras tanto.', rate:'9.61', go:{card:'listo', port:'liqcol'} },
+  { id:'vista', title:'Portafolio Especial Skandia Vista', desc:'Disponible cuando lo necesites.', rate:'8.64', go:{card:'listo', port:'vista'} },
+  { id:'pro',   title:'Portafolio Skandia Pro', desc:'Diversifica con deuda pública y privada para estabilizar tu inversión.', rate:'10.97', go:{card:'listo', port:'pro'} },
+  { id:'mezcla',title:'Mezcla Cauta', desc:'Aquí tú eliges con qué monto empezar y nosotros gestionamos tu meta.', rate:'9.44', go:{card:'delega', port:'mezcla'} },
+];
+S.mix = { monto:0, sel:new Set(), pct:Object.fromEntries(MIX.map(m=>[m.id,0])) };
+const mixTotal = () => Object.values(S.mix.pct).reduce((a,b)=>a+b,0);
+
+function renderMix(){
+  $('#mix').innerHTML = `<div class="mix">
+    <p class="mix-l">Monto total que quieres invertir:</p>
+    <div class="money" id="mix-m-box"><input id="mix-monto" inputmode="numeric" placeholder="Ingresa un valor" style="padding-left:46px"></div>
+    <div class="mix-grid">${MIX.map(m=>`
+      <div class="mix-c" data-mix="${m.id}">
+        <div class="mix-top"><h5>${m.title}</h5><input type="checkbox" aria-label="Incluir ${m.title}"></div>
+        <p>${m.desc}</p>
+        <div class="mix-d"><b>Distribución</b>
+          <input type="range" min="0" max="100" step="1" value="0" aria-label="Distribución ${m.title}">
+          <span class="mix-pct"><input type="text" inputmode="numeric" value="0" maxlength="3" aria-label="Porcentaje ${m.title}"><span>%</span></span>
+        </div>
+        <p class="mix-amt"></p>
+        <button class="mix-sim" type="button" data-mixsim="${m.id}">Simular con rent. E.A: ${m.rate}%>></button>
+      </div>`).join('')}
+    </div>
+    <p class="mix-tot" id="mix-tot"></p>
+    <button class="cta" id="mix-cta" type="button">¡Quiero invertir!</button>
+  </div>`;
+  const root=$('#mix');
+  bindMoney($('#mix-monto'), n=>{ S.mix.monto=n; $('#mix-m-box').classList.toggle('green',!!n); updateMix(); });
+  const setPct=(id,v)=>{ S.mix.pct[id]=Math.max(0,Math.min(100,Math.round(v)||0)); if(S.mix.pct[id]>0) S.mix.sel.add(id); updateMix(id); };
+  root.addEventListener('input', e=>{
+    const c=e.target.closest('[data-mix]'); if(!c) return; const id=c.dataset.mix;
+    if(e.target.type==='range') setPct(id, +e.target.value);
+    else if(e.target.type==='text'){ e.target.value=e.target.value.replace(/\D/g,''); setPct(id, +e.target.value); }
+  });
+  root.addEventListener('change', e=>{
+    const c=e.target.closest('[data-mix]'); if(!c || e.target.type!=='checkbox') return; const id=c.dataset.mix;
+    // al marcar, asigna lo que falte para 100% (si hay); al desmarcar, libera su porcentaje
+    if(e.target.checked){ S.mix.sel.add(id); setPct(id, Math.max(0, 100 - (mixTotal() - S.mix.pct[id]))); }
+    else { S.mix.sel.delete(id); setPct(id, 0); }
+  });
+  root.addEventListener('click', e=>{
+    const b=e.target.closest('[data-mixsim]'); if(!b) return;
+    const g=MIX.find(m=>m.id===b.dataset.mixsim).go;
+    selectCard(g.card);
+    if(g.plazo){ S.cat.plazo=g.plazo; renderDetail(); }
+    if(g.port){ S.port=g.port; renderDetail(); }
+    setTimeout(()=>$('#detail').scrollIntoView({behavior:'smooth',block:'start'}),80);
+  });
+  $('#mix-cta').addEventListener('click', ()=>{
+    const tot=mixTotal();
+    if(!(S.mix.monto>0 && tot===100)){ modal(`<h3>Completa tu distribución</h3><p>${S.mix.monto>0?'':'Ingresa el monto total que quieres invertir. '}${tot===100?'':`La distribución debe sumar exactamente 100% (hoy suma ${tot}%).`}</p><button class="btn" style="width:100%;padding:14px 0;margin-top:18px" data-close>Entendido</button>`); return; }
+    const rows=MIX.filter(m=>S.mix.pct[m.id]>0).map(m=>`<dt>${m.title}</dt><dd>${S.mix.pct[m.id]}% · ${fmt(S.mix.monto*S.mix.pct[m.id]/100)}</dd>`).join('');
+    modal(`${OKIC}<h3>¡Vamos a invertir!</h3><p>Así quedaría distribuida tu inversión de <b>${fmt(S.mix.monto)}</b>:</p><dl>${rows}</dl><p style="font-size:12px;margin-top:16px">Prototipo: aquí continuaría el flujo de perfilamiento, verificación de identidad y primer aporte.</p><button class="btn" style="width:100%;padding:14px 0;margin-top:14px" data-close>Continuar</button>`);
+  });
+  updateMix();
+}
+function updateMix(skipId){
+  MIX.forEach(m=>{
+    const c=$(`[data-mix="${m.id}"]`), v=S.mix.pct[m.id];
+    const r=c.querySelector('input[type=range]'), n=c.querySelector('.mix-pct input'), k=c.querySelector('input[type=checkbox]');
+    r.value=v; r.style.setProperty('--fill', v+'%');
+    if(document.activeElement!==n) n.value=v;
+    const on = v>0 || S.mix.sel.has(m.id); k.checked = on; c.classList.toggle('on', on);
+    c.querySelector('.mix-amt').textContent = v>0 && S.mix.monto ? fmt(S.mix.monto*v/100) : '';
+  });
+  const tot=mixTotal(), ok = tot===100, ready = ok && S.mix.monto>0;
+  const el=$('#mix-tot');
+  el.textContent = ok ? 'Total asignado: 100% ✓' : `Total asignado: ${tot}% — debe sumar exactamente 100%`;
+  el.classList.toggle('ok', ok);
+  $('#mix-cta').classList.toggle('ok', ready);
+}
+
+/* ---------- Pop-ups "Conoce más información" (tarjetas FVP) ---------- */
+const SUP = n => `<sup>(${n})</sup>`;
+const MD_LI = arr => `<ul class="mi-list">${arr.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+const FOOT_AFP = '<p>Portafolios pertenecientes al Fondo Voluntario de Pensión Skandia Multifund administrado por Skandia AFP - ACCAI S.A</p>';
+const FOOT_1 = `<p>${SUP(1)} Beneficios tributarios: Los aportes al Fondo Voluntario de Pensión pueden acceder a beneficios tributarios y las operaciones realizadas con recursos del Fondo pueden estar exentas del GMF, de acuerdo con los artículos 126-1 y 879 del Estatuto Tributario y demás legislación vigente. La aplicación de estos beneficios está sujeta a los requisitos, límites y condiciones establecidos en la ley y a las condiciones particulares de cada cliente.</p>`;
+const MORE_MODALS = {
+  ritmo: () => `
+    <h2 class="mi-h">Conoce los C.A.T. de Skandia Multifund, una alternativa de inversión a plazo fijo con una rentabilidad objetivo${SUP(2)} definida desde el inicio.</h2>
+    <p class="mi-sub">Un viaje, una moto, un postgrado. Lo difícil ya lo pensaste, ahora falta que la plata haga su parte</p>
+    <p class="mi-strong">Aquí podrías invertir a un plazo fijo con una rentabilidad objetivo definida.</p>
+    <hr class="mi-hr">
+    <div class="mi-center">${MD_LI(['Perfil de riesgo conservador','Portafolios cerrados a 6 meses y 12 meses','Sin monto mínimo','Baja volatilidad',`Rentabilidad objetivo ${SUP(2)}`,'Invierte en títulos de renta fija, de deuda pública y deuda privada, locales e internacionales.'])}</div>
+    <div class="mi-foot">
+      <p>${SUP(2)}La rentabilidad objetivo es una rentabilidad estimada neta después de comisiones que se aspira alcanzar, basada en las características de los activos elegibles para realizar la inversión y las condiciones actuales de mercado. No obstante, Skandia no garantiza o promete rentabilidades futuras ni que esa rentabilidad objetivo se obtendrá, puedes consultar la rentabilidad objetivo más actualizada en <a href="https://inversiones.skandia.com.co/cat" target="_blank" rel="noopener noreferrer">https://inversiones.skandia.com.co/cat</a></p>
+      ${FOOT_AFP}
+    </div>`,
+  listo: () => {
+    const cols = [
+      ['Portafolio Especial Skandia Vista','Disponible cuando lo necesites',['Perfil de riesgo conservador.','Sin monto mínimo','Baja volatilidad','Gestión activa del portafolio por parte de nuestros expertos','Invierte principalmente en cuentas de ahorro, y títulos de renta fija (menos de 180 días)','Máxima estabilidad: hasta 100% en depósitos a la vista.',`Aplica beneficios tributarios${SUP(1)} de Skandia Multifund.`,'Horizonte sugerido: Menos de 1 año']],
+      ['Portafolio Skandia Strategist Liquidez Colombia','Tu dinero disponible cuando lo necesites, mientras se invierte buscando crecimiento.',['Perfil de riesgo conservador.','Sin monto mínimo','Baja volatilidad','Gestión activa del portafolio por parte de nuestros expertos','Invierte principalmente en títulos de renta fija de menos de 2 años.','Liquidez en cualquier momento',`Aplica beneficios tributarios${SUP(1)} de Skandia Multifund`,'Horizonte sugerido: 1 a 2 años']],
+      ['Portafolio Skandia Pro','Diversifica con deuda pública y privada para estabilizar tu inversión.',['Perfil de riesgo conservador.','Sin monto mínimo','Baja volatilidad','Gestión activa del portafolio por parte de nuestros expertos','Invierte en títulos de renta fija de deuda Pública y Privada de mediano plazo.','Liquidez en cualquier momento',`Aplica beneficios tributarios${SUP(1)} de Skandia Multifund`,'Horizonte sugerido: Superior a 2 años']],
+      // Liquidez USA: confirmar con producto/legal si aplica "Sin monto mínimo" (no se incluye hasta validar)
+      ['Portafolio Skandia Strategist Liquidez USA','Inviertes y retiras en pesos, sin necesidad de una cuenta en dólares.',['Perfil de riesgo agresivo.','Exposición principal al comportamiento del dólar a través de instrumentos líquidos.','Gestión activa del portafolio por parte de nuestros expertos','Invierte principalmente en cuentas de ahorro y títulos de renta fija en dólares.','El resultado depende sobre todo de la tasa de cambio (USD/COP).',`Aplica beneficios tributarios${SUP(1)} de Skandia Multifund.`,'Horizonte sugerido: Menos de un año si tu intención es exponerte al comportamiento del dólar.']],
+    ];
+    return `
+    <h2 class="mi-h">Encuentra una alternativa de inversión según tus necesidades:</h2>
+    <hr class="mi-hr">
+    <div class="mi-grid4">${cols.map(([h,s,li])=>`<div><h4>${h}</h4><p>${s}</p>${MD_LI(li)}</div>`).join('')}</div>
+    <div class="mi-foot">${FOOT_1}${FOOT_AFP}</div>`;
+  },
+  // "Mi dinero para el futuro": sin desglose aprobado todavía → solo estructura + marcador
+  futuro: () => `
+    <span class="mi-badge">Pendiente copy final de negocio</span>
+    <h2 class="mi-h">Mi dinero para el futuro</h2>
+    <p class="mi-sub">Portafolios disponibles en esta alternativa:</p>
+    <hr class="mi-hr">
+    <div class="mi-center">${MD_LI(['Portafolio Skandia Bonos Colombia Plus','Portafolio especial renta fija global','Portafolio Skandia Acciones global','Strategist Acciones Colombia'])}</div>
+    <div class="mi-foot">
+      <p>${SUP(3)} Las rentabilidades históricas no son garantía de resultados futuros. Los portafolios pertenecientes al Fondo Voluntario de Pensión Skandia Multifund son administrados por Skandia AFP - ACCAI S.A. y difieren a los Fondos Obligatorios de Pensiones que prevé la Ley 100 de 1993.</p>
+      ${FOOT_AFP}
+    </div>`,
+  delega: () => `
+    <h2 class="mi-h">Tú defines cómo quieres invertir. Nosotros gestionamos el portafolio.</h2>
+    <p class="mi-strong">Elige tu perfil de riesgo y horizonte de inversión y delega la gestión en nuestro equipo experto.</p>
+    <hr class="mi-hr">
+    <div class="mi-2col">
+      <div>
+        <h4>Mezcla Cauta</h4>
+        <p class="mi-p">Tu primer paso en Skandia Invest-ed${SUP(4)} para delegar la gestión de tu inversión.</p>
+        <h4 style="margin-top:26px">Portafolios</h4>
+        <p class="mi-p mi-mix"><b style="color:#45B83F">18.5%</b> - FPV Especial Vista<br><b style="color:#1E7F34">81.5%</b> - FPV Strategist Liquidez Col</p>
+        <div class="mi-bar"><span style="width:18.5%;background:#5AC551">18.5</span><span style="width:81.5%;background:#1E7F34">81.5</span></div>
+        <p class="mi-cap">Así se distribuyen tus recursos entre los portafolios que componen la Mezcla Cauta.</p>
+      </div>
+      <div class="mi-vc">${MD_LI(['Perfil de riesgo conservador.','Sin monto mínimo.','Gestión profesional de las inversiones.','Actualización automática de la mezcla de inversión.',`Aplica beneficios tributarios${SUP(1)} de Skandia Multifund.`])}</div>
+    </div>
+    <div class="mi-foot">${FOOT_1}<p>${SUP(4)}Skandia INVEST-ED es un servicio que pertenece a la plataforma del Fondo Voluntario de Pensión Skandia Multifund.</p>${FOOT_AFP}</div>`,
+};
+const CLASIF = '<p class="mi-clasif">Clasificación: producto simple masivo. Puedes invertir sin una recomendación personalizada. Si quieres una recomendación, habla con un asesor.</p>';
+function modalBig(inner){
+  // Enunciado global de clasificación: encabeza el pie legal de todos los pop-ups
+  inner = inner.replace('<div class="mi-foot">', '<div class="mi-foot">'+CLASIF);
+  $('#modal-root').innerHTML = `<div class="ov" data-close><div class="md md-big" role="dialog" aria-modal="true">
+    <button class="x x-big" data-close aria-label="Cerrar"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#45B83F" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <div class="mi-side"><span class="mi-afp">Skandia AFP - ACCAI S.A.</span><span class="mi-vig"><b>VIGILADO</b> SUPERINTENDENCIA FINANCIERA DE COLOMBIA</span></div>
+    <div class="mi-body">${inner}</div></div></div>`;
+}
+
 function moreInfo(id){
+  if(MORE_MODALS[id]){ modalBig(MORE_MODALS[id]()); return; }
   const c = allCards().find(c=>c.id===id);
   modal(`<h3>${c.title}</h3><dl>${Object.entries(c.info).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
     <p style="font-size:12px;margin-top:16px">Las rentabilidades históricas no son garantía de resultados futuros.</p>
@@ -1196,14 +1448,15 @@ document.addEventListener('click', e=>{
   const tab = t.closest('[data-tab]'); if(tab){ switchTab(tab.dataset.tab); return; }
   const sc = t.closest('[data-scroll]'); if(sc){ $('#'+sc.dataset.scroll).scrollIntoView({behavior:'smooth',block:'center'}); return; }
   if(t.closest('[data-modal="asesoria"]')){ asesoria(); return; }
+  if(t.closest('[data-doc]')){ e.preventDefault(); modal(`<h3>Prospecto del portafolio</h3><p>El prospecto contiene las reglas, riesgos, comisiones y políticas de inversión del portafolio. Léelo antes de invertir.</p><p style="font-size:12.5px">Prototipo: aquí se abriría el documento PDF del prospecto.</p><button class="btn" style="width:100%;padding:14px 0;margin-top:18px" data-close>Entendido</button>`); return; }
   const more = t.closest('[data-more]'); if(more){ e.stopPropagation(); moreInfo(more.dataset.more); return; }
   const sim = t.closest('[data-sim]'); if(sim){ $('#modal-root').innerHTML=''; selectCard(sim.dataset.sim); return; }
   const card = t.closest('[data-card]'); if(card){ selectCard(card.dataset.card); return; }
-  if(t.closest('[data-toggle-multi]')){ $('#multi').classList.toggle('open'); return; }
+  if(t.closest('[data-toggle-multi]')){ if(S.tab==='fvp') $('#multi').classList.toggle('open'); return; }
 });
 document.addEventListener('keydown', e=>{ if(e.key==='Escape') $('#modal-root').innerHTML=''; });
 
-renderCards(); route();
+renderCards(); renderMix(); route();
 </script>
 </body>
 </html>
